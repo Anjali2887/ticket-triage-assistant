@@ -1,0 +1,252 @@
+[
+ {
+  "id": "T-001",
+  "title": "Login page shows 500 error for all staff",
+  "body": "Since 9 AM nobody can log in to the admin portal. About 60 people are blocked.",
+  "category": "bug",
+  "priority": "P1",
+  "component": "auth",
+  "duplicate_of": null,
+  "golden": true
+ },
+ {
+  "id": "T-002",
+  "title": "Need access to the Reports dashboard",
+  "body": "I joined the risk team this week. Please give me read access to the monthly Reports dashboard. My manager approved it.",
+  "category": "access_request",
+  "priority": "P3",
+  "component": "reports",
+  "duplicate_of": null,
+  "golden": true
+ },
+ {
+  "id": "T-003",
+  "title": "NEFT payments stuck in pending since morning",
+  "body": "About 40 NEFT transfers have been Pending for 3 hours. Customers are calling and asking where their money is.",
+  "category": "bug",
+  "priority": "P1",
+  "component": "payments",
+  "duplicate_of": null,
+  "golden": false
+ },
+ {
+  "id": "T-004",
+  "title": "How do I export last month's report to Excel?",
+  "body": "I can see the report on screen but I cannot find a download button. Can I get it as an Excel file?",
+  "category": "question",
+  "priority": "P4",
+  "component": "reports",
+  "duplicate_of": null,
+  "golden": true
+ },
+ {
+  "id": "T-005",
+  "title": "Wrong IFSC saved for a customer's beneficiary",
+  "body": "A saved beneficiary has a wrong IFSC code, so every transfer to them fails. Please correct the record. The right code is in the attached email.",
+  "category": "data_fix",
+  "priority": "P3",
+  "component": "payments",
+  "duplicate_of": null,
+  "golden": true
+ },
+ {
+  "id": "T-006",
+  "title": "Push notifications arrive twice on Android",
+  "body": "Testers say each transaction alert shows two times on Android. iPhones are fine. Nothing is lost, it is just annoying.",
+  "category": "bug",
+  "priority": "P3",
+  "component": "notifications",
+  "duplicate_of": null,
+  "golden": false
+ },
+ {
+  "id": "T-007",
+  "title": "Many transfers still showing Pending, customers complaining",
+  "body": "Since 6 AM many NEFT payments have not completed. Customer care gets many calls and has no answer.",
+  "category": "bug",
+  "priority": "P1",
+  "component": "payments",
+  "duplicate_of": "T-003",
+  "golden": false
+ },
+ {
+  "id": "T-008",
+  "title": "Add me to the approvers group in the admin portal",
+  "body": "I am now a team lead and need to approve refund requests. Please add my account to the approvers group.",
+  "category": "access_request",
+  "priority": "P3",
+  "component": "admin_portal",
+  "duplicate_of": null,
+  "golden": true
+ },
+ {
+  "id": "T-009",
+  "title": "Duplicate customer record after the nightly merge",
+  "body": "Customer C1042 now appears twice after last night's merge job, with different balances. Please merge the two records into one.",
+  "category": "data_fix",
+  "priority": "P3",
+  "component": "data_pipeline",
+  "duplicate_of": null,
+  "golden": false
+ },
+ {
+  "id": "T-010",
+  "title": "Report totals are off by one day after midnight",
+  "body": "The daily total on the Reports page includes yesterday's late transactions after 12 AM. Finance saw the mismatch while closing the month.",
+  "category": "bug",
+  "priority": "P2",
+  "component": "reports",
+  "duplicate_of": null,
+  "golden": false
+ },
+ {
+  "id": "T-011",
+  "title": "Typo in the Hindi label of the Pay now button",
+  "body": "On the mobile payment screen, the Hindi text on the Pay now button has a spelling mistake. Everything else works.",
+  "category": "bug",
+  "priority": "P4",
+  "component": "mobile_app",
+  "duplicate_of": null,
+  "golden": true
+ },
+ {
+  "id": "T-012",
+  "title": "Daily totals do not match the ledger near midnight",
+  "body": "Totals on the daily report differ from the ledger for transactions after 11:30 PM. It looks like a time zone cut-off problem. Finance needs it fixed before month end.",
+  "category": "bug",
+  "priority": "P2",
+  "component": "reports",
+  "duplicate_of": "T-010",
+  "golden": true
+ },
+ {
+  "id": "T-013",
+  "title": "Nightly data load failed, dashboards are empty",
+  "body": "The 2 AM data load did not finish. All dashboards show no data for yesterday. Teams cannot see numbers until it is rerun.",
+  "category": "bug",
+  "priority": "P2",
+  "component": "data_pipeline",
+  "duplicate_of": null,
+  "golden": true
+ },
+ {
+  "id": "T-014",
+  "title": "How long is a password reset link valid?",
+  "body": "A user asked how long the link in the password reset email works. I could not find it in the help pages.",
+  "category": "question",
+  "priority": "P4",
+  "component": "auth",
+  "duplicate_of": null,
+  "golden": false
+ },
+ {
+  "id": "T-015",
+  "title": "Change account type from savings to current",
+  "body": "The account ending 9902 was opened with the wrong type. Please change it from savings to current. The signed request form is attached.",
+  "category": "data_fix",
+  "priority": "P3",
+  "component": "admin_portal",
+  "duplicate_of": null,
+  "golden": true
+ },
+ {
+  "id": "T-016",
+  "title": "Cannot sign in to the admin portal, server error",
+  "body": "Everyone on my floor gets an error page when signing in this morning. It started around 9 AM. We cannot work.",
+  "category": "bug",
+  "priority": "P1",
+  "component": "auth",
+  "duplicate_of": "T-001",
+  "golden": true
+ },
+ {
+  "id": "T-017",
+  "title": "Request: view permission for the monthly risk reports",
+  "body": "New joiner in the risk team. Please let me open the monthly Reports dashboard. My manager is okay with it.",
+  "category": "access_request",
+  "priority": "P3",
+  "component": "reports",
+  "duplicate_of": "T-002",
+  "golden": false
+ },
+ {
+  "id": "T-018",
+  "title": "Double alerts on Android phones",
+  "body": "Each payment alert shows two times on Android devices. iOS users do not see this. No alerts are missing.",
+  "category": "bug",
+  "priority": "P3",
+  "component": "notifications",
+  "duplicate_of": "T-006",
+  "golden": true
+ },
+ {
+  "id": "T-019",
+  "title": "Remove my old team's access to the payments admin screens",
+  "body": "I moved from payments to the reports team last month. Please remove my access to the payment admin screens and keep my reports access.",
+  "category": "access_request",
+  "priority": "P3",
+  "component": "admin_portal",
+  "duplicate_of": null,
+  "golden": false
+ },
+ {
+  "id": "T-020",
+  "title": "Which time zone do the daily reports use?",
+  "body": "Is the daily transactions report calculated in IST or UTC? I could not find this written anywhere.",
+  "category": "question",
+  "priority": "P4",
+  "component": "reports",
+  "duplicate_of": null,
+  "golden": true
+ },
+ {
+  "id": "T-021",
+  "title": "Customer's mobile number is wrong in the profile",
+  "body": "A customer asked us to correct his registered mobile number. The old number now belongs to someone else. ID proof is attached.",
+  "category": "data_fix",
+  "priority": "P3",
+  "component": "admin_portal",
+  "duplicate_of": null,
+  "golden": false
+ },
+ {
+  "id": "T-022",
+  "title": "Customers see another person's balance in the mobile app",
+  "body": "Two customers say they saw a different person's balance after logging in to the mobile app. It happens only sometimes.",
+  "category": "bug",
+  "priority": "P1",
+  "component": "mobile_app",
+  "duplicate_of": null,
+  "golden": true
+ },
+ {
+  "id": "T-023",
+  "title": "UPI payments time out for one partner bank's customers",
+  "body": "Customers of one partner bank get a timeout when paying by UPI. Other banks work. It started yesterday evening and many customers are complaining.",
+  "category": "bug",
+  "priority": "P2",
+  "component": "payments",
+  "duplicate_of": null,
+  "golden": true
+ },
+ {
+  "id": "T-024",
+  "title": "Where can I see who approved a refund?",
+  "body": "An auditor asked who approved refund R-5531. Is there a screen in the admin portal that shows the approver?",
+  "category": "question",
+  "priority": "P4",
+  "component": "admin_portal",
+  "duplicate_of": null,
+  "golden": true
+ },
+ {
+  "id": "T-025",
+  "title": "App crashes when opening statements on an old Android phone",
+  "body": "The app closes when I open the statement page on an Android 9 phone. Newer phones are fine. The website works as a workaround.",
+  "category": "bug",
+  "priority": "P3",
+  "component": "mobile_app",
+  "duplicate_of": null,
+  "golden": false
+ }
+]
